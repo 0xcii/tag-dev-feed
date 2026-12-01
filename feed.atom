@@ -1,10 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-01T01:01:00.631Z</id>
+    <id>urn:2026-12-01T18:36:22.749Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-01T01:01:00.631Z</updated>
+    <updated>2026-12-01T18:36:22.749Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Atomic Settlement and the Margin Period of Risk]]></title>
+        <id>https://medium.com/p/af5cff928096</id>
+        <link href="https://coinsbench.com/atomic-settlement-and-the-margin-period-of-risk-af5cff928096?source=rss----f1cfd22cde3e---4"/>
+        <updated>2026-12-01T11:20:57.000Z</updated>
+        <author>
+            <name>Gaya Chandrasekaran</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Architecting Trust Without Disclosure: Zero-Knowledge Cryptography, Recursive Proofs, and Polygon…]]></title>
+        <id>https://medium.com/p/ed8e0374971d</id>
+        <link href="https://coinsbench.com/architecting-trust-without-disclosure-zero-knowledge-cryptography-recursive-proofs-and-polygon-ed8e0374971d?source=rss----f1cfd22cde3e---4"/>
+        <updated>2026-12-01T11:20:53.000Z</updated>
+        <author>
+            <name>Drraghavendra</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Interoperability and the Architecture of Scale]]></title>
+        <id>https://medium.com/p/ddf7c3b807c7</id>
+        <link href="https://coinsbench.com/interoperability-and-the-architecture-of-scale-ddf7c3b807c7?source=rss----f1cfd22cde3e---4"/>
+        <updated>2026-12-01T11:20:35.000Z</updated>
+        <author>
+            <name>Gaya Chandrasekaran</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Most businesses believe they are PCI compliant, but in fact, generally they are not.]]></title>
         <id>https://medium.com/p/6dfd20712933</id>
@@ -160,33 +187,6 @@ Continue reading on Coinmonks »]]></summary>
         <updated>2026-11-18T08:55:28.000Z</updated>
         <author>
             <name>Murat Geldyev</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A 2015 Ethereum wallet sent a 0.05 ETH test. Seven deployers forged 30 payments it never made]]></title>
-        <id>https://medium.com/p/73b05e029b81</id>
-        <link href="https://coinsbench.com/a-2015-ethereum-wallet-sent-a-0-05-eth-test-seven-deployers-forged-30-payments-it-never-made-73b05e029b81?source=rss----f1cfd22cde3e---4"/>
-        <updated>2026-11-17T12:55:09.000Z</updated>
-        <author>
-            <name>Muhammad Azhar</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[One relayer deployed 359 fake tokens to write payments you never made into your wallet history]]></title>
-        <id>https://medium.com/p/c627019a6b2d</id>
-        <link href="https://coinsbench.com/one-relayer-deployed-359-fake-tokens-to-write-payments-you-never-made-into-your-wallet-history-c627019a6b2d?source=rss----f1cfd22cde3e---4"/>
-        <updated>2026-11-17T12:55:05.000Z</updated>
-        <author>
-            <name>Muhammad Azhar</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Interoperability and Cross-Chain Composability: Why Connecting Blockchains Is Harder Than It Looks]]></title>
-        <id>https://medium.com/p/0c879d918004</id>
-        <link href="https://coinsbench.com/interoperability-and-cross-chain-composability-why-connecting-blockchains-is-harder-than-it-looks-0c879d918004?source=rss----f1cfd22cde3e---4"/>
-        <updated>2026-11-17T12:54:55.000Z</updated>
-        <author>
-            <name>Samuel AYODEJI</name>
         </author>
     </entry>
 </feed>
