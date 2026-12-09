@@ -17,7 +17,7 @@
           "description": "Since every Polymarket trade settles on-chain and is fully public, you can watch any wallet in real time and mirror its positions using a Polymarket Copytrading bot. In theory that sounds straightforward: find profitable traders and copy them. In practice, it’s a bit trickier than that. After testing thousands of trades across multiple leaders, I […]\nThe post I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are appeared first on cryptomaton.",
           "link": "https://www.cryptomaton.org/2026/12/06/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-based-on-how-copyable-they-actually-are/",
           "publishedOn": "2026-12-06T15:49:29.000Z",
-          "wordCount": 11330,
+          "wordCount": 11370,
           "title": "I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are",
           "enclosure": {
             "url": "https://www.cryptomaton.org/wp-content/uploads/2026/12/Video-Project-2-1.mp4",
@@ -33,6 +33,46 @@
       "feedUrl": "https://coinsbench.com/feed",
       "siteUrl": "https://coinsbench.com?source=rss----f1cfd22cde3e---4",
       "articles": [
+        {
+          "id": "https://medium.com/p/f059f642a729",
+          "author": "Kevin Nyaga",
+          "description": "",
+          "link": "https://coinsbench.com/why-are-japanese-bonds-so-hot-right-now-f059f642a729?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-09T10:06:35.000Z",
+          "wordCount": null,
+          "title": "Why are Japanese bonds so hot right now?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/ed8649406a44",
+          "author": "CryptoNoah",
+          "description": "",
+          "link": "https://coinsbench.com/building-an-atomic-settlement-example-with-canton-and-daml-ed8649406a44?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-09T10:06:11.000Z",
+          "wordCount": null,
+          "title": "Building an Atomic Settlement Example with Canton and Daml",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/bfd3a1399db5",
+          "author": "Muhammad Azhar",
+          "description": "",
+          "link": "https://coinsbench.com/electrums-channel-backups-were-missing-one-key-for-422-days-200-228-sats-can-t-be-moved-bfd3a1399db5?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-09T10:06:05.000Z",
+          "wordCount": null,
+          "title": "Electrum’s channel backups were missing one key for 422 days. 200,228 sats can’t be moved",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/0ef38392468d",
+          "author": "Muhammad Azhar",
+          "description": "",
+          "link": "https://coinsbench.com/the-fix-for-liquids-first-cache-bug-wrote-the-second-and-598-50-btc-still-hasn-t-moved-0ef38392468d?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-09T10:05:58.000Z",
+          "wordCount": null,
+          "title": "The fix for Liquid’s first cache bug wrote the second, and 598.50 BTC still hasn’t moved",
+          "imageUrl": null
+        },
         {
           "id": "https://medium.com/p/06ab144e63a5",
           "author": "Wen-Ting (Joseph) Wang",
@@ -91,46 +131,6 @@
           "publishedOn": "2026-11-25T09:29:47.000Z",
           "wordCount": null,
           "title": "How to Test a Solana Program Upgrade Against Its Known Callers",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/2450d3dae5a3",
-          "author": "Muhammad Azhar",
-          "description": "",
-          "link": "https://coinsbench.com/17-fake-eth-tokens-forged-1-65-million-transfers-five-wallets-paid-the-look-alike-2450d3dae5a3?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-11-25T09:29:46.000Z",
-          "wordCount": null,
-          "title": "17 fake ETH tokens forged 1.65 million transfers. Five wallets paid the look-alike",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/544a0bbc931a",
-          "author": "Samuel AYODEJI",
-          "description": "",
-          "link": "https://coinsbench.com/yield-bearing-stablecoins-stable-value-passive-returns-but-at-what-risk-544a0bbc931a?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-11-23T13:00:29.000Z",
-          "wordCount": null,
-          "title": "Yield-Bearing Stablecoins: Stable Value, Passive Returns, But at What Risk?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/edec2cfbf629",
-          "author": "Daniel Mabadeje",
-          "description": "",
-          "link": "https://coinsbench.com/i-just-made-an-update-to-php-solidity-package-and-a-small-confession-to-make-edec2cfbf629?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-11-23T13:00:23.000Z",
-          "wordCount": null,
-          "title": "I just made an update to PHP Solidity Package and a small confession to make",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/552fa7b761f8",
-          "author": "Bozhidar Bonev",
-          "description": "",
-          "link": "https://coinsbench.com/soas-vi-the-money-changers-who-can-neither-be-expelled-from-temple-nor-rewarded-part-ii-552fa7b761f8?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-11-22T19:56:01.000Z",
-          "wordCount": null,
-          "title": "SOAS VI — The money-changers who can neither be expelled from temple nor rewarded: Part II",
           "imageUrl": null
         }
       ]
