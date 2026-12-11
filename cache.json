@@ -7,32 +7,40 @@
       "articles": []
     },
     {
-      "title": "cryptomaton",
-      "feedUrl": "https://www.cryptomaton.org/feed/",
-      "siteUrl": "https://www.cryptomaton.org/",
-      "articles": [
-        {
-          "id": "https://www.cryptomaton.org/?p=1787",
-          "author": "Andrei",
-          "description": "Since every Polymarket trade settles on-chain and is fully public, you can watch any wallet in real time and mirror its positions using a Polymarket Copytrading bot. In theory that sounds straightforward: find profitable traders and copy them. In practice, it’s a bit trickier than that. After testing thousands of trades across multiple leaders, I […]\nThe post I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are appeared first on cryptomaton.",
-          "link": "https://www.cryptomaton.org/2026/12/06/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-based-on-how-copyable-they-actually-are/",
-          "publishedOn": "2026-12-06T15:49:29.000Z",
-          "wordCount": null,
-          "title": "I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are",
-          "enclosure": {
-            "url": "https://www.cryptomaton.org/wp-content/uploads/2026/12/Video-Project-2-1.mp4",
-            "length": "1917219",
-            "type": "video/mp4"
-          },
-          "imageUrl": null
-        }
-      ]
-    },
-    {
       "title": "CoinsBench - Medium",
       "feedUrl": "https://coinsbench.com/feed",
       "siteUrl": "https://coinsbench.com?source=rss----f1cfd22cde3e---4",
       "articles": [
+        {
+          "id": "https://medium.com/p/4cac5a36b3d6",
+          "author": "Samuel AYODEJI",
+          "description": "",
+          "link": "https://coinsbench.com/quantum-computing-and-the-future-of-blockchain-security-should-crypto-holders-be-worried-4cac5a36b3d6?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-11T09:25:14.000Z",
+          "wordCount": null,
+          "title": "Quantum Computing and the Future of Blockchain Security: Should Crypto Holders Be Worried?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/01cbe2b8122b",
+          "author": "Paul Bennett",
+          "description": "",
+          "link": "https://coinsbench.com/solanas-trading-activity-is-picking-up-what-do-the-numbers-show-01cbe2b8122b?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-11T09:25:10.000Z",
+          "wordCount": null,
+          "title": "Solana’s Trading Activity Is Picking Up. What Do the Numbers Show?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/343044eabb6a",
+          "author": "Muhammad Azhar",
+          "description": "",
+          "link": "https://coinsbench.com/i-hand-wrote-ripemd-160-to-dodge-a-problem-i-did-not-have-343044eabb6a?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-11T09:25:06.000Z",
+          "wordCount": null,
+          "title": "I hand-wrote RIPEMD-160 to dodge a problem I did not have",
+          "imageUrl": null
+        },
         {
           "id": "https://medium.com/p/f059f642a729",
           "author": "Kevin Nyaga",
@@ -101,36 +109,6 @@
           "publishedOn": "2026-12-01T11:20:53.000Z",
           "wordCount": null,
           "title": "Architecting Trust Without Disclosure: Zero-Knowledge Cryptography, Recursive Proofs, and Polygon…",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/ddf7c3b807c7",
-          "author": "Gaya Chandrasekaran",
-          "description": "",
-          "link": "https://coinsbench.com/interoperability-and-the-architecture-of-scale-ddf7c3b807c7?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-12-01T11:20:35.000Z",
-          "wordCount": null,
-          "title": "Interoperability and the Architecture of Scale",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/8e38f534ad6e",
-          "author": "Muhammad Azhar",
-          "description": "",
-          "link": "https://coinsbench.com/i-priced-the-gas-behind-17-fake-eth-tokens-3-32-eth-and-most-of-the-rows-were-fake-dollars-8e38f534ad6e?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-11-25T09:29:49.000Z",
-          "wordCount": null,
-          "title": "I priced the gas behind 17 fake ETH tokens: 3.32 ETH, and most of the rows were fake dollars",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/443e32953dd5",
-          "author": "Wen-Ting (Joseph) Wang",
-          "description": "",
-          "link": "https://coinsbench.com/how-to-test-a-solana-program-upgrade-against-its-known-callers-443e32953dd5?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-11-25T09:29:47.000Z",
-          "wordCount": null,
-          "title": "How to Test a Solana Program Upgrade Against Its Known Callers",
           "imageUrl": null
         }
       ]

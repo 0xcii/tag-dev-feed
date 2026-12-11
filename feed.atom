@@ -1,10 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-11T05:16:56.864Z</id>
+    <id>urn:2026-12-11T22:51:32.265Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-11T05:16:56.864Z</updated>
+    <updated>2026-12-11T22:51:32.265Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Quantum Computing and the Future of Blockchain Security: Should Crypto Holders Be Worried?]]></title>
+        <id>https://medium.com/p/4cac5a36b3d6</id>
+        <link href="https://coinsbench.com/quantum-computing-and-the-future-of-blockchain-security-should-crypto-holders-be-worried-4cac5a36b3d6?source=rss----f1cfd22cde3e---4"/>
+        <updated>2026-12-11T09:25:14.000Z</updated>
+        <author>
+            <name>Samuel AYODEJI</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Solana’s Trading Activity Is Picking Up. What Do the Numbers Show?]]></title>
+        <id>https://medium.com/p/01cbe2b8122b</id>
+        <link href="https://coinsbench.com/solanas-trading-activity-is-picking-up-what-do-the-numbers-show-01cbe2b8122b?source=rss----f1cfd22cde3e---4"/>
+        <updated>2026-12-11T09:25:10.000Z</updated>
+        <author>
+            <name>Paul Bennett</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I hand-wrote RIPEMD-160 to dodge a problem I did not have]]></title>
+        <id>https://medium.com/p/343044eabb6a</id>
+        <link href="https://coinsbench.com/i-hand-wrote-ripemd-160-to-dodge-a-problem-i-did-not-have-343044eabb6a?source=rss----f1cfd22cde3e---4"/>
+        <updated>2026-12-11T09:25:06.000Z</updated>
+        <author>
+            <name>Muhammad Azhar</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Does society only recognise suffering when it becomes visible?]]></title>
         <id>https://medium.com/p/f016d47eae96</id>
@@ -134,17 +161,6 @@ Continue reading on Coinmonks »]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are]]></title>
-        <id>https://www.cryptomaton.org/?p=1787</id>
-        <link href="https://www.cryptomaton.org/2026/12/06/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-based-on-how-copyable-they-actually-are/"/>
-        <updated>2026-12-06T15:49:29.000Z</updated>
-        <summary type="html"><![CDATA[Since every Polymarket trade settles on-chain and is fully public, you can watch any wallet in real time and mirror its positions using a Polymarket Copytrading bot. In theory that sounds straightforward: find profitable traders and copy them. In practice, it’s a bit trickier than that. After testing thousands of trades across multiple leaders, I […]
-The post I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are appeared first on cryptomaton.]]></summary>
-        <author>
-            <name>Andrei</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Reading an Ethereum Transaction: Gas Fees and Internal Transfers]]></title>
         <id>https://medium.com/p/06ab144e63a5</id>
         <link href="https://coinsbench.com/reading-an-ethereum-transaction-gas-fees-and-internal-transfers-06ab144e63a5?source=rss----f1cfd22cde3e---4"/>
@@ -169,33 +185,6 @@ The post I made a Polymarket Copytrading app that ranks top traders based on how
         <updated>2026-12-01T11:20:53.000Z</updated>
         <author>
             <name>Drraghavendra</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Interoperability and the Architecture of Scale]]></title>
-        <id>https://medium.com/p/ddf7c3b807c7</id>
-        <link href="https://coinsbench.com/interoperability-and-the-architecture-of-scale-ddf7c3b807c7?source=rss----f1cfd22cde3e---4"/>
-        <updated>2026-12-01T11:20:35.000Z</updated>
-        <author>
-            <name>Gaya Chandrasekaran</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I priced the gas behind 17 fake ETH tokens: 3.32 ETH, and most of the rows were fake dollars]]></title>
-        <id>https://medium.com/p/8e38f534ad6e</id>
-        <link href="https://coinsbench.com/i-priced-the-gas-behind-17-fake-eth-tokens-3-32-eth-and-most-of-the-rows-were-fake-dollars-8e38f534ad6e?source=rss----f1cfd22cde3e---4"/>
-        <updated>2026-11-25T09:29:49.000Z</updated>
-        <author>
-            <name>Muhammad Azhar</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Test a Solana Program Upgrade Against Its Known Callers]]></title>
-        <id>https://medium.com/p/443e32953dd5</id>
-        <link href="https://coinsbench.com/how-to-test-a-solana-program-upgrade-against-its-known-callers-443e32953dd5?source=rss----f1cfd22cde3e---4"/>
-        <updated>2026-11-25T09:29:47.000Z</updated>
-        <author>
-            <name>Wen-Ting (Joseph) Wang</name>
         </author>
     </entry>
     <entry>
