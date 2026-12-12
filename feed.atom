@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-11T22:51:32.265Z</id>
+    <id>urn:2026-12-12T12:07:57.643Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-11T22:51:32.265Z</updated>
+    <updated>2026-12-12T12:07:57.643Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -158,6 +158,17 @@ Continue reading on Coinmonks »]]></summary>
         <updated>2026-12-09T10:05:58.000Z</updated>
         <author>
             <name>Muhammad Azhar</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are]]></title>
+        <id>https://www.cryptomaton.org/?p=1787</id>
+        <link href="https://www.cryptomaton.org/2026/12/06/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-based-on-how-copyable-they-actually-are/"/>
+        <updated>2026-12-06T15:49:29.000Z</updated>
+        <summary type="html"><![CDATA[Since every Polymarket trade settles on-chain and is fully public, you can watch any wallet in real time and mirror its positions using a Polymarket Copytrading bot. In theory that sounds straightforward: find profitable traders and copy them. In practice, it’s a bit trickier than that. After testing thousands of trades across multiple leaders, I […]
+The post I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are appeared first on cryptomaton.]]></summary>
+        <author>
+            <name>Andrei</name>
         </author>
     </entry>
     <entry>
