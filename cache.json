@@ -17,14 +17,14 @@
           "description": "Since every Polymarket trade settles on-chain and is fully public, you can watch any wallet in real time and mirror its positions using a Polymarket Copytrading bot. In theory that sounds straightforward: find profitable traders and copy them. In practice, it’s a bit trickier than that. After testing thousands of trades across multiple leaders, I […]\nThe post I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are appeared first on cryptomaton.",
           "link": "https://www.cryptomaton.org/2026/12/06/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-based-on-how-copyable-they-actually-are/",
           "publishedOn": "2026-12-06T15:49:29.000Z",
-          "wordCount": null,
+          "wordCount": 3407,
           "title": "I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are",
           "enclosure": {
             "url": "https://www.cryptomaton.org/wp-content/uploads/2026/12/Video-Project-2-1.mp4",
             "length": "1917219",
             "type": "video/mp4"
           },
-          "imageUrl": null
+          "imageUrl": "https://www.cryptomaton.org/wp-content/uploads/2026/12/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-v0-ldh3r16zcq5i1.webp"
         }
       ]
     },
@@ -33,6 +33,16 @@
       "feedUrl": "https://coinsbench.com/feed",
       "siteUrl": "https://coinsbench.com?source=rss----f1cfd22cde3e---4",
       "articles": [
+        {
+          "id": "https://medium.com/p/28e6d6aa496e",
+          "author": "Bozhidar Bonev",
+          "description": "",
+          "link": "https://coinsbench.com/soas-vii-give-me-a-leverage-big-enough-and-i-will-bankrupt-the-protocol-28e6d6aa496e?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-12T19:26:01.000Z",
+          "wordCount": null,
+          "title": "SOAS VII: Give Me A Leverage Big Enough And I Will Bankrupt The Protocol",
+          "imageUrl": null
+        },
         {
           "id": "https://medium.com/p/4cac5a36b3d6",
           "author": "Samuel AYODEJI",
@@ -121,16 +131,6 @@
           "publishedOn": "2026-12-01T11:20:57.000Z",
           "wordCount": null,
           "title": "Atomic Settlement and the Margin Period of Risk",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/ed8e0374971d",
-          "author": "Drraghavendra",
-          "description": "",
-          "link": "https://coinsbench.com/architecting-trust-without-disclosure-zero-knowledge-cryptography-recursive-proofs-and-polygon-ed8e0374971d?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-12-01T11:20:53.000Z",
-          "wordCount": null,
-          "title": "Architecting Trust Without Disclosure: Zero-Knowledge Cryptography, Recursive Proofs, and Polygon…",
           "imageUrl": null
         }
       ]

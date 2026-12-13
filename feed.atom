@@ -1,10 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-12T12:07:57.643Z</id>
+    <id>urn:2026-12-13T05:01:25.480Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-12T12:07:57.643Z</updated>
+    <updated>2026-12-13T05:01:25.480Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[SOAS VII: Give Me A Leverage Big Enough And I Will Bankrupt The Protocol]]></title>
+        <id>https://medium.com/p/28e6d6aa496e</id>
+        <link href="https://coinsbench.com/soas-vii-give-me-a-leverage-big-enough-and-i-will-bankrupt-the-protocol-28e6d6aa496e?source=rss----f1cfd22cde3e---4"/>
+        <updated>2026-12-12T19:26:01.000Z</updated>
+        <author>
+            <name>Bozhidar Bonev</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Quantum Computing and the Future of Blockchain Security: Should Crypto Holders Be Worried?]]></title>
         <id>https://medium.com/p/4cac5a36b3d6</id>
@@ -187,15 +196,6 @@ The post I made a Polymarket Copytrading app that ranks top traders based on how
         <updated>2026-12-01T11:20:57.000Z</updated>
         <author>
             <name>Gaya Chandrasekaran</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Architecting Trust Without Disclosure: Zero-Knowledge Cryptography, Recursive Proofs, and Polygon…]]></title>
-        <id>https://medium.com/p/ed8e0374971d</id>
-        <link href="https://coinsbench.com/architecting-trust-without-disclosure-zero-knowledge-cryptography-recursive-proofs-and-polygon-ed8e0374971d?source=rss----f1cfd22cde3e---4"/>
-        <updated>2026-12-01T11:20:53.000Z</updated>
-        <author>
-            <name>Drraghavendra</name>
         </author>
     </entry>
     <entry>
