@@ -17,7 +17,7 @@
           "description": "Since every Polymarket trade settles on-chain and is fully public, you can watch any wallet in real time and mirror its positions using a Polymarket Copytrading bot. In theory that sounds straightforward: find profitable traders and copy them. In practice, it’s a bit trickier than that. After testing thousands of trades across multiple leaders, I […]\nThe post I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are appeared first on cryptomaton.",
           "link": "https://www.cryptomaton.org/2026/12/06/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-based-on-how-copyable-they-actually-are/",
           "publishedOn": "2026-12-06T15:49:29.000Z",
-          "wordCount": 3407,
+          "wordCount": 3380,
           "title": "I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are",
           "enclosure": {
             "url": "https://www.cryptomaton.org/wp-content/uploads/2026/12/Video-Project-2-1.mp4",
@@ -33,6 +33,56 @@
       "feedUrl": "https://coinsbench.com/feed",
       "siteUrl": "https://coinsbench.com?source=rss----f1cfd22cde3e---4",
       "articles": [
+        {
+          "id": "https://medium.com/p/26b5bc9885da",
+          "author": "Kevin Nyaga",
+          "description": "",
+          "link": "https://coinsbench.com/what-will-it-take-to-build-a-crypto-payment-business-in-2027-26b5bc9885da?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-14T10:36:47.000Z",
+          "wordCount": null,
+          "title": "What Will It Take to Build a Crypto Payment Business in 2027?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/963798822d09",
+          "author": "siddarth sisodia",
+          "description": "",
+          "link": "https://coinsbench.com/my-fuzz-test-passed-the-bug-was-still-there-963798822d09?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-14T10:36:36.000Z",
+          "wordCount": null,
+          "title": "My Fuzz Test Passed. The Bug Was Still There.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/6582e09393d6",
+          "author": "Manmit",
+          "description": "",
+          "link": "https://coinsbench.com/gasless-transactions-arent-really-gasless-what-developers-need-to-know-about-erc-4337-6582e09393d6?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-14T10:36:31.000Z",
+          "wordCount": null,
+          "title": "Gasless Transactions Aren’t Really Gasless: What Developers Need to Know About ERC-4337",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/4ed7f5469656",
+          "author": "Prasanna Sethuraman",
+          "description": "From prime factoring and elliptic curves to quantum phase estimation, Shor’s algorithm, post quantum cryptography and a sober reality…\nContinue reading on CoinsBench »",
+          "link": "https://coinsbench.com/questionably-secure-cryptographic-locks-and-their-inflated-threats-4ed7f5469656?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-14T10:36:25.000Z",
+          "wordCount": null,
+          "title": "Questionably Secure Cryptographic Locks and their Inflated Threats",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/3962482450d9",
+          "author": "Kevin Nyaga",
+          "description": "",
+          "link": "https://coinsbench.com/how-much-does-it-cost-to-launch-a-crypto-exchange-in-2026-3962482450d9?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-14T10:36:12.000Z",
+          "wordCount": null,
+          "title": "How much does it cost to launch a crypto exchange in 2026?",
+          "imageUrl": null
+        },
         {
           "id": "https://medium.com/p/28e6d6aa496e",
           "author": "Bozhidar Bonev",
@@ -82,56 +132,6 @@
           "wordCount": null,
           "title": "Why are Japanese bonds so hot right now?",
           "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/ed8649406a44",
-          "author": "CryptoNoah",
-          "description": "",
-          "link": "https://coinsbench.com/building-an-atomic-settlement-example-with-canton-and-daml-ed8649406a44?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-12-09T10:06:11.000Z",
-          "wordCount": null,
-          "title": "Building an Atomic Settlement Example with Canton and Daml",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/bfd3a1399db5",
-          "author": "Muhammad Azhar",
-          "description": "",
-          "link": "https://coinsbench.com/electrums-channel-backups-were-missing-one-key-for-422-days-200-228-sats-can-t-be-moved-bfd3a1399db5?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-12-09T10:06:05.000Z",
-          "wordCount": null,
-          "title": "Electrum’s channel backups were missing one key for 422 days. 200,228 sats can’t be moved",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/0ef38392468d",
-          "author": "Muhammad Azhar",
-          "description": "",
-          "link": "https://coinsbench.com/the-fix-for-liquids-first-cache-bug-wrote-the-second-and-598-50-btc-still-hasn-t-moved-0ef38392468d?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-12-09T10:05:58.000Z",
-          "wordCount": null,
-          "title": "The fix for Liquid’s first cache bug wrote the second, and 598.50 BTC still hasn’t moved",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/06ab144e63a5",
-          "author": "Wen-Ting (Joseph) Wang",
-          "description": "",
-          "link": "https://coinsbench.com/reading-an-ethereum-transaction-gas-fees-and-internal-transfers-06ab144e63a5?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-12-02T07:27:22.000Z",
-          "wordCount": null,
-          "title": "Reading an Ethereum Transaction: Gas Fees and Internal Transfers",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/af5cff928096",
-          "author": "Gaya Chandrasekaran",
-          "description": "",
-          "link": "https://coinsbench.com/atomic-settlement-and-the-margin-period-of-risk-af5cff928096?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-12-01T11:20:57.000Z",
-          "wordCount": null,
-          "title": "Atomic Settlement and the Margin Period of Risk",
-          "imageUrl": null
         }
       ]
     },
@@ -141,103 +141,103 @@
       "siteUrl": "https://medium.com/coinmonks?source=rss----721b17443fd5---4",
       "articles": [
         {
-          "id": "https://medium.com/p/2e1805bb8c9f",
-          "author": "Liam James",
+          "id": "https://medium.com/p/f408ca00cb7b",
+          "author": "Wen-Ting (Joseph) Wang",
           "description": "",
-          "link": "https://medium.com/coinmonks/tokenization-in-the-rwa-boom-what-founders-need-to-build-differently-in-2026-2e1805bb8c9f?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-13T11:07:44.000Z",
+          "link": "https://medium.com/coinmonks/the-steadiest-stablecoin-is-not-always-the-dollar-one-f408ca00cb7b?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-14T13:41:41.000Z",
           "wordCount": null,
-          "title": "Tokenization in the RWA Boom: What Founders Need to Build Differently in 2026",
+          "title": "The Steadiest Stablecoin Is Not Always the Dollar One",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/37230256282d",
-          "author": "Mihawk",
-          "description": "",
-          "link": "https://medium.com/coinmonks/how-fast-are-stablecoin-transactions-faster-than-you-can-blink-37230256282d?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-13T11:06:28.000Z",
-          "wordCount": null,
-          "title": "How Fast Are Stablecoin Transactions? Faster Than You Can Blink",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/e4fe999aaf78",
-          "author": "Dr. Ink and grace",
-          "description": "",
-          "link": "https://medium.com/coinmonks/returning-to-your-dreams-after-life-interrupted-them-e4fe999aaf78?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-13T11:05:25.000Z",
-          "wordCount": null,
-          "title": "Returning to your dreams after life interrupted them.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/69cf398870a8",
-          "author": "Daniel Cross",
-          "description": "",
-          "link": "https://medium.com/coinmonks/why-did-only-part-of-my-crypto-order-fill-69cf398870a8?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-13T11:03:35.000Z",
-          "wordCount": null,
-          "title": "Why did only part of my crypto order fill?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/a5698aba6bfd",
-          "author": "Maxine P.",
-          "description": "",
-          "link": "https://medium.com/coinmonks/investors-love-fintech-but-do-they-love-fintech-built-on-outsourced-tech-a5698aba6bfd?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-13T11:03:27.000Z",
-          "wordCount": null,
-          "title": "Investors Love Fintech. But Do They Love Fintech Built on Outsourced Tech?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/d139668e9869",
-          "author": "NordFX",
-          "description": "",
-          "link": "https://medium.com/coinmonks/nordfx-morning-update-december-10-2026-d139668e9869?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-13T11:03:20.000Z",
-          "wordCount": null,
-          "title": "NordFX Morning Update — December 10, 2026",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/0889780536ef",
-          "author": "David Tevzadze",
-          "description": "",
-          "link": "https://medium.com/coinmonks/the-traffic-light-rule-what-a-fintech-should-launch-first-in-crypto-0889780536ef?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-13T11:03:14.000Z",
-          "wordCount": null,
-          "title": "The Traffic Light Rule: What a Fintech Should Launch First in Crypto",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/134fe4c42362",
+          "id": "https://medium.com/p/75a17777cd4a",
           "author": "Gary Howitt",
           "description": "",
-          "link": "https://medium.com/coinmonks/solana-quantum-security-upgrade-2027-134fe4c42362?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-13T11:02:33.000Z",
+          "link": "https://medium.com/coinmonks/roth-ira-5-year-rule-explained-withdraw-tax-free-75a17777cd4a?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-14T13:41:33.000Z",
           "wordCount": null,
-          "title": "Solana’s Quantum-Safe Upgrade: What SOL Investors Need to Know",
+          "title": "The Roth IRA 5-Year Rule Explained: When Can You Withdraw Your Money Tax-Free?",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/dab8451c6151",
-          "author": "Kkayaann",
-          "description": "",
-          "link": "https://medium.com/coinmonks/the-op-stack-is-becoming-the-default-chain-for-crypto-exchanges-dab8451c6151?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-13T11:02:27.000Z",
+          "id": "https://medium.com/p/de9dac3960ff",
+          "author": "Chetan Dugar",
+          "description": "Bitcoin won the decade, then lost the one word that sold it. I traced the safe story through six jobs in ten years, graded every exam, and…\nContinue reading on Coinmonks »",
+          "link": "https://medium.com/coinmonks/why-bitcoin-is-losing-its-safe-story-after-10-years-de9dac3960ff?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-14T13:40:57.000Z",
           "wordCount": null,
-          "title": "The OP Stack Is Becoming the Default Chain for Crypto Exchanges",
+          "title": "Why Bitcoin Is Losing Its “Safe” Story After 10 Years",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/4ecc3bf18855",
-          "author": "Dr. Ink and grace",
+          "id": "https://medium.com/p/1b8e1c7d88a2",
+          "author": "Maxine P.",
           "description": "",
-          "link": "https://medium.com/coinmonks/shera-4ecc3bf18855?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-13T11:02:05.000Z",
+          "link": "https://medium.com/coinmonks/new-assets-new-rules-rethinking-traditional-investment-principles-1b8e1c7d88a2?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-14T13:39:57.000Z",
           "wordCount": null,
-          "title": "My unexpected Guardian: Shera",
+          "title": "New Assets, New Rules? Rethinking Traditional Investment Principles",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/d8c72967449f",
+          "author": "Lila Mani Niraula",
+          "description": "",
+          "link": "https://medium.com/coinmonks/wheeler-national-wildlife-refuge-a-model-for-wildlife-conservation-and-biodiversity-protection-d8c72967449f?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-14T13:39:37.000Z",
+          "wordCount": null,
+          "title": "Wheeler National Wildlife Refuge: A Model for Wildlife Conservation and Biodiversity Protection",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/a7e92daba738",
+          "author": "Lila Mani Niraula",
+          "description": "",
+          "link": "https://medium.com/coinmonks/summer-travel-in-nepal-between-desire-and-risk-a7e92daba738?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-14T13:39:21.000Z",
+          "wordCount": null,
+          "title": "“Summer Travel in Nepal: Between Desire and Risk”",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/98a5c181c383",
+          "author": "Median E. Al Rawashdah",
+          "description": "",
+          "link": "https://medium.com/coinmonks/building-was-the-hard-part-until-now-98a5c181c383?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-14T13:39:09.000Z",
+          "wordCount": null,
+          "title": "Building was the hard part. Until now.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/b7ab8ff05062",
+          "author": "Michael P. Di Fulvio",
+          "description": "A difficult first green candle, $48,000 Bitcoin, depressed valuation metrics and a 7.2%\nContinue reading on Coinmonks »",
+          "link": "https://medium.com/coinmonks/bitcoin-breaks-nine-red-weeks-why-relief-is-not-yet-recovery-b7ab8ff05062?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-14T13:38:59.000Z",
+          "wordCount": null,
+          "title": "Bitcoin Breaks Nine Red Weeks: Why Relief Is Not Yet Recovery",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/08b4901d48fc",
+          "author": "NordFX",
+          "description": "",
+          "link": "https://medium.com/coinmonks/nordfx-morning-update-december-14-2026-08b4901d48fc?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-14T13:38:44.000Z",
+          "wordCount": null,
+          "title": "NordFX Morning Update — December 14, 2026",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/eb34410a268e",
+          "author": "The Shyam Journal",
+          "description": "",
+          "link": "https://medium.com/coinmonks/web3-payment-gateways-stablecoins-nfts-and-defi-eb34410a268e?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-14T13:38:39.000Z",
+          "wordCount": null,
+          "title": "Web3 Payment Gateways: Stablecoins, NFTs and DeFi",
           "imageUrl": null
         }
       ]
@@ -247,6 +247,16 @@
       "feedUrl": "https://medium.com/feed/block-magnates/tagged/solidity",
       "siteUrl": "https://blog.blockmagnates.com/tagged/solidity?source=rss----18fa961f1eff--solidity",
       "articles": [
+        {
+          "id": "https://medium.com/p/f081f07ad273",
+          "author": "ZidaneRare",
+          "description": "",
+          "link": "https://blog.blockmagnates.com/i-spent-12-hours-hunting-bugs-in-a-live-defi-protocol-i-submitted-nothing-on-purpose-f081f07ad273?source=rss----18fa961f1eff--solidity",
+          "publishedOn": "2026-12-14T12:17:23.000Z",
+          "wordCount": null,
+          "title": "I spent 12 hours hunting bugs in a live DeFi protocol. I submitted nothing, on purpose.",
+          "imageUrl": null
+        },
         {
           "id": "https://medium.com/p/b942272ef01e",
           "author": "Drraghavendra",
