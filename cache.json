@@ -1,6 +1,34 @@
 {
   "sources": [
     {
+      "title": "Crypto Market Pool",
+      "feedUrl": "https://cryptomarketpool.com/feed/",
+      "siteUrl": "https://cryptomarketpool.com/",
+      "articles": []
+    },
+    {
+      "title": "cryptomaton",
+      "feedUrl": "https://www.cryptomaton.org/feed/",
+      "siteUrl": "https://www.cryptomaton.org/",
+      "articles": [
+        {
+          "id": "https://www.cryptomaton.org/?p=1787",
+          "author": "Andrei",
+          "description": "Since every Polymarket trade settles on-chain and is fully public, you can watch any wallet in real time and mirror its positions using a Polymarket Copytrading bot. In theory that sounds straightforward: find profitable traders and copy them. In practice, it’s a bit trickier than that. After testing thousands of trades across multiple leaders, I […]\nThe post I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are appeared first on cryptomaton.",
+          "link": "https://www.cryptomaton.org/2026/12/06/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-based-on-how-copyable-they-actually-are/",
+          "publishedOn": "2026-12-06T15:49:29.000Z",
+          "wordCount": 3423,
+          "title": "I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are",
+          "enclosure": {
+            "url": "https://www.cryptomaton.org/wp-content/uploads/2026/12/Video-Project-2-1.mp4",
+            "length": "1917219",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://www.cryptomaton.org/wp-content/uploads/2026/12/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-v0-ldh3r16zcq5i1.webp"
+        }
+      ]
+    },
+    {
       "title": "CoinsBench - Medium",
       "feedUrl": "https://coinsbench.com/feed",
       "siteUrl": "https://coinsbench.com?source=rss----f1cfd22cde3e---4",
@@ -113,103 +141,103 @@
       "siteUrl": "https://medium.com/coinmonks?source=rss----721b17443fd5---4",
       "articles": [
         {
-          "id": "https://medium.com/p/fe52e0f2f295",
-          "author": "SimpleSwap.io",
-          "description": "",
-          "link": "https://medium.com/coinmonks/zcash-price-prediction-2026-to-2030-what-analysts-forecast-and-what-moves-zec-fe52e0f2f295?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-16T12:17:03.000Z",
+          "id": "https://medium.com/p/fc01095f01d8",
+          "author": "Mustafa Akbulut",
+          "description": "Imagine depositing tokens into a DeFi vault and receiving nothing in return. The transaction succeeds, your tokens leave your wallet, but…\nContinue reading on Coinmonks »",
+          "link": "https://medium.com/coinmonks/smart-contract-vulnerabilities-unveiled-erc-4626-vault-inflation-attack-fc01095f01d8?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-18T12:08:23.000Z",
           "wordCount": null,
-          "title": "Zcash Price Prediction 2026 to 2030: What Analysts Forecast and What Moves ZEC",
+          "title": "Smart Contract Vulnerabilities Unveiled: ERC-4626 Vault Inflation Attack",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/1948deb724df",
-          "author": "ileana gray",
+          "id": "https://medium.com/p/7479c8bd42cf",
+          "author": "Mateo alon",
           "description": "",
-          "link": "https://medium.com/coinmonks/what-happens-to-your-bitcoin-when-you-die-why-your-family-may-lose-access-1948deb724df?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-16T12:15:31.000Z",
+          "link": "https://medium.com/coinmonks/make-your-ico-launch-a-stronger-business-move-7479c8bd42cf?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-18T12:08:02.000Z",
           "wordCount": null,
-          "title": "What Happens to Your Bitcoin When You Die? Why Your Family May Lose Access",
+          "title": "Make Your ICO Launch a Stronger Business Move",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/5bca16fa2245",
+          "id": "https://medium.com/p/66a014d1c854",
           "author": "Michael P. Di Fulvio",
-          "description": "Why autonomous software development must answer to configuration management, provenance, reproducible builds, and human engineering…\nContinue reading on Coinmonks »",
-          "link": "https://medium.com/coinmonks/ai-can-write-the-code-but-who-controls-the-baseline-5bca16fa2245?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-16T12:15:03.000Z",
+          "description": "How RPOW turned Hashcash into transferable value and what changed from Bitcoin v0.1 to Bitcoin Core today\nContinue reading on Coinmonks »",
+          "link": "https://medium.com/coinmonks/before-bitcoin-hal-finney-made-proof-of-work-spendable-66a014d1c854?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-18T12:07:28.000Z",
           "wordCount": null,
-          "title": "AI Can Write the Code. But Who Controls the Baseline?",
+          "title": "Before Bitcoin, Hal Finney Made Proof of Work Spendable",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/eac301f51904",
-          "author": "ileana gray",
-          "description": "",
-          "link": "https://medium.com/coinmonks/ethereum-news-why-vitalik-buterin-wants-to-make-ethereum-4-billion-times-harder-to-hack-eac301f51904?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-16T12:14:44.000Z",
-          "wordCount": null,
-          "title": "Ethereum News: Why Vitalik Buterin Wants to Make Ethereum 4 Billion Times Harder to Hack",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/1c77547705d1",
+          "id": "https://medium.com/p/c1742832a05c",
           "author": "NordFX",
           "description": "",
-          "link": "https://medium.com/coinmonks/nordfx-morning-update-december-15-2026-1c77547705d1?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-16T12:14:28.000Z",
+          "link": "https://medium.com/coinmonks/nordfx-morning-update-december-17-2026-c1742832a05c?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-18T12:07:06.000Z",
           "wordCount": null,
-          "title": "NordFX Morning Update — December 15, 2026",
+          "title": "NordFX Morning Update — December 17, 2026",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/19be4f9d4dbf",
-          "author": "Muhammad Azhar",
+          "id": "https://medium.com/p/c3fe91519e05",
+          "author": "Rebacca thakur",
           "description": "",
-          "link": "https://medium.com/coinmonks/mempool-space-gave-one-bitcoin-block-a-0-and-a-100-health-score-it-depends-on-the-server-19be4f9d4dbf?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-16T12:14:22.000Z",
+          "link": "https://medium.com/coinmonks/post-quantum-cryptography-for-bitcoin-why-dormant-wallets-are-moving-and-what-developers-are-c3fe91519e05?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-18T12:06:40.000Z",
           "wordCount": null,
-          "title": "mempool.space gave one Bitcoin block a 0% and a 100% health score. It depends on the server",
+          "title": "Post-Quantum Cryptography for Bitcoin: Why Dormant Wallets Are Moving and What Developers Are…",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/3aab2b794a2b",
-          "author": "Mark Timmis",
-          "description": "tl;dr\nContinue reading on Coinmonks »",
-          "link": "https://medium.com/coinmonks/the-week-in-review-3aab2b794a2b?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-16T12:14:06.000Z",
-          "wordCount": null,
-          "title": "The week in review.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/8f48d953a8ce",
-          "author": "Mark Timmis",
-          "description": "tl;dr\nContinue reading on Coinmonks »",
-          "link": "https://medium.com/coinmonks/regulatory-developments-in-the-us-8f48d953a8ce?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-16T12:13:59.000Z",
-          "wordCount": null,
-          "title": "Regulatory developments in the US.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/a15a280b027a",
+          "id": "https://medium.com/p/7c8565d25560",
           "author": "Diksha_fintech",
           "description": "",
-          "link": "https://medium.com/coinmonks/ethereums-160-bit-security-proposal-can-ai-change-blockchain-security-forever-a15a280b027a?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-16T12:12:36.000Z",
+          "link": "https://medium.com/coinmonks/from-theory-to-roadmap-understanding-bitcoins-post-quantum-security-challenge-7c8565d25560?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-18T12:06:28.000Z",
           "wordCount": null,
-          "title": "Ethereum’s 160-Bit Security Proposal: Can AI Change Blockchain Security Forever?",
+          "title": "From Theory to Roadmap: Understanding Bitcoin’s Post-Quantum Security Challenge",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/bdf7537b0e9e",
-          "author": "Mihawk",
+          "id": "https://medium.com/p/b10f8ec64ab6",
+          "author": "johnsonsmith",
           "description": "",
-          "link": "https://medium.com/coinmonks/terra-collapse-lessons-that-november-2026-just-re-tested-bdf7537b0e9e?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-16T12:12:22.000Z",
+          "link": "https://medium.com/coinmonks/why-crypto-exchanges-are-shutting-down-and-what-new-founders-can-learn-b10f8ec64ab6?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-18T12:05:34.000Z",
           "wordCount": null,
-          "title": "Terra Collapse Lessons That November 2026 Just Re-Tested",
+          "title": "Why Crypto Exchanges Are Shutting Down, and What New Founders Can Learn",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/ae6a0ae02f04",
+          "author": "Finance News Nest",
+          "description": "",
+          "link": "https://medium.com/coinmonks/american-investors-share-top-5-financial-moves-planned-for-2027-ae6a0ae02f04?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-18T12:05:25.000Z",
+          "wordCount": null,
+          "title": "American Investors Share Top 5 Financial Moves Planned for 2027",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/8f47cbfeb9a9",
+          "author": "Crypto mechanic",
+          "description": "",
+          "link": "https://medium.com/coinmonks/if-you-still-own-altcoins-from-the-last-bull-run-read-this-before-you-open-your-wallet-again-8f47cbfeb9a9?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-18T12:04:59.000Z",
+          "wordCount": null,
+          "title": "If You Still Own Altcoins From the Last Bull Run, Read This Before You Open Your Wallet Again",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/903c84743314",
+          "author": "BitCLI",
+          "description": "",
+          "link": "https://medium.com/coinmonks/why-telegram-trading-bots-are-broken-and-how-ai-turned-a-cli-into-a-1-tap-terminal-903c84743314?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-18T12:03:41.000Z",
+          "wordCount": null,
+          "title": "Why Telegram Trading Bots Are Broken — And How AI Turned a CLI Into a 1-Tap Terminal",
           "imageUrl": null
         }
       ]
