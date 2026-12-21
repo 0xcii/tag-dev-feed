@@ -1,38 +1,40 @@
 {
   "sources": [
     {
-      "title": "Crypto Market Pool",
-      "feedUrl": "https://cryptomarketpool.com/feed/",
-      "siteUrl": "https://cryptomarketpool.com/",
-      "articles": []
-    },
-    {
-      "title": "cryptomaton",
-      "feedUrl": "https://www.cryptomaton.org/feed/",
-      "siteUrl": "https://www.cryptomaton.org/",
-      "articles": [
-        {
-          "id": "https://www.cryptomaton.org/?p=1787",
-          "author": "Andrei",
-          "description": "Since every Polymarket trade settles on-chain and is fully public, you can watch any wallet in real time and mirror its positions using a Polymarket Copytrading bot. In theory that sounds straightforward: find profitable traders and copy them. In practice, it’s a bit trickier than that. After testing thousands of trades across multiple leaders, I […]\nThe post I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are appeared first on cryptomaton.",
-          "link": "https://www.cryptomaton.org/2026/12/06/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-based-on-how-copyable-they-actually-are/",
-          "publishedOn": "2026-12-06T15:49:29.000Z",
-          "wordCount": 3423,
-          "title": "I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are",
-          "enclosure": {
-            "url": "https://www.cryptomaton.org/wp-content/uploads/2026/12/Video-Project-2-1.mp4",
-            "length": "1917219",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://www.cryptomaton.org/wp-content/uploads/2026/12/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-v0-ldh3r16zcq5i1.webp"
-        }
-      ]
-    },
-    {
       "title": "CoinsBench - Medium",
       "feedUrl": "https://coinsbench.com/feed",
       "siteUrl": "https://coinsbench.com?source=rss----f1cfd22cde3e---4",
       "articles": [
+        {
+          "id": "https://medium.com/p/289d460c9616",
+          "author": "no-hive",
+          "description": "",
+          "link": "https://coinsbench.com/why-uniswap-v4-will-be-studied-for-decades-289d460c9616?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-21T12:28:50.000Z",
+          "wordCount": null,
+          "title": "Why Uniswap v4 Will Be Studied for Decades",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/e528304b3d70",
+          "author": "siddarth sisodia",
+          "description": "",
+          "link": "https://coinsbench.com/how-i-found-a-zero-fee-bug-in-meteoras-dynamic-bonding-curve-e528304b3d70?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-21T12:28:47.000Z",
+          "wordCount": null,
+          "title": "How I Found a Zero-Fee Bug in Meteora’s Dynamic Bonding Curve",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/a5e3a1e788e1",
+          "author": "siddarth sisodia",
+          "description": "",
+          "link": "https://coinsbench.com/nobody-owns-address-0-until-someone-does-how-a-renounced-contract-cost-hydration-2-23m-a5e3a1e788e1?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-21T12:28:36.000Z",
+          "wordCount": null,
+          "title": "Nobody Owns address(0), Until Someone Does: How a Renounced Contract Cost Hydration $2.23M",
+          "imageUrl": null
+        },
         {
           "id": "https://medium.com/p/13885563afcf",
           "author": "Bozhidar Bonev",
@@ -102,36 +104,6 @@
           "wordCount": null,
           "title": "How much does it cost to launch a crypto exchange in 2026?",
           "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/28e6d6aa496e",
-          "author": "Bozhidar Bonev",
-          "description": "",
-          "link": "https://coinsbench.com/soas-vii-give-me-a-leverage-big-enough-and-i-will-bankrupt-the-protocol-28e6d6aa496e?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-12-12T19:26:01.000Z",
-          "wordCount": null,
-          "title": "SOAS VII: Give Me A Leverage Big Enough And I Will Bankrupt The Protocol",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/4cac5a36b3d6",
-          "author": "Samuel AYODEJI",
-          "description": "",
-          "link": "https://coinsbench.com/quantum-computing-and-the-future-of-blockchain-security-should-crypto-holders-be-worried-4cac5a36b3d6?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-12-11T09:25:14.000Z",
-          "wordCount": null,
-          "title": "Quantum Computing and the Future of Blockchain Security: Should Crypto Holders Be Worried?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/01cbe2b8122b",
-          "author": "Paul Bennett",
-          "description": "",
-          "link": "https://coinsbench.com/solanas-trading-activity-is-picking-up-what-do-the-numbers-show-01cbe2b8122b?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-12-11T09:25:10.000Z",
-          "wordCount": null,
-          "title": "Solana’s Trading Activity Is Picking Up. What Do the Numbers Show?",
-          "imageUrl": null
         }
       ]
     },
@@ -141,103 +113,103 @@
       "siteUrl": "https://medium.com/coinmonks?source=rss----721b17443fd5---4",
       "articles": [
         {
-          "id": "https://medium.com/p/c70390b3cbf4",
+          "id": "https://medium.com/p/921c08cb5e22",
           "author": "Medarion",
           "description": "",
-          "link": "https://medium.com/coinmonks/142-secondary-deals-1-6-billion-disclosed-liquidity-is-no-longer-the-side-door-c70390b3cbf4?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-21T06:17:48.000Z",
+          "link": "https://medium.com/coinmonks/7-african-startup-investors-put-100-of-their-deals-in-1-sector-mastercard-leads-with-13-921c08cb5e22?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-21T13:00:36.000Z",
           "wordCount": null,
-          "title": "142 Secondary Deals, $1.6 Billion Disclosed. Liquidity Is No Longer the Side Door",
+          "title": "7 African Startup Investors Put 100% of Their Deals in 1 Sector. Mastercard Leads With 13",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/a998b87ff6aa",
-          "author": "Chetan Dugar",
-          "description": "Much of the world’s open-source AI now runs on Chinese models anyone can download.I followed the money, the chips and the off switch, and…\nContinue reading on Coinmonks »",
-          "link": "https://medium.com/coinmonks/why-is-china-giving-away-its-best-ai-models-to-the-world-for-free-a998b87ff6aa?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-21T06:17:34.000Z",
-          "wordCount": null,
-          "title": "Why Is China Giving Away Its Best AI Models to the World for Free?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/86826a2ce059",
-          "author": "Noor Mohammad",
-          "description": "AI labs, a spy agency’s warning and a Fed rate hike hit a tired market in the same week. What actually broke, what didn’t, and how to…\nContinue reading on Coinmonks »",
-          "link": "https://medium.com/coinmonks/bitcoin-crashed-32-over-a-flaw-no-one-has-found-in-it-86826a2ce059?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-21T06:17:07.000Z",
-          "wordCount": null,
-          "title": "Bitcoin Crashed 32% Over a Flaw No One Has Found in It",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/cb9271b771b4",
-          "author": "Abhinav Jain",
+          "id": "https://medium.com/p/c7b101888f1b",
+          "author": "Sundarapandy",
           "description": "",
-          "link": "https://medium.com/coinmonks/the-butterfly-and-the-scalpel-hate-taste-and-the-people-you-cannot-fire-cb9271b771b4?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-21T06:17:04.000Z",
+          "link": "https://medium.com/coinmonks/ai-agent-payments-how-stablecoins-will-power-the-next-wave-of-autonomous-commerce-c7b101888f1b?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-21T13:00:33.000Z",
           "wordCount": null,
-          "title": "The Butterfly and the Scalpel: Hate, Taste and the People You Cannot Fire",
+          "title": "AI Agent Payments: How Stablecoins Will Power the Next Wave of Autonomous Commerce",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/bb40877a7dc0",
-          "author": "Medarion",
+          "id": "https://medium.com/p/5fc5d4b48337",
+          "author": "Arun Kumar Balusamy",
           "description": "",
-          "link": "https://medium.com/coinmonks/african-startup-capital-rebounded-40-5-to-3-17-billion-but-the-typical-deal-stayed-at-400-000-bb40877a7dc0?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-21T06:16:41.000Z",
+          "link": "https://medium.com/coinmonks/the-genius-act-explained-for-founders-what-changes-for-stablecoin-businesses-in-2027-5fc5d4b48337?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-21T13:00:22.000Z",
           "wordCount": null,
-          "title": "African Startup Capital Rebounded 40.5% to $3.17 Billion, but the Typical Deal Stayed at $400,000",
+          "title": "The GENIUS Act Explained for Founders: What Changes for Stablecoin Businesses in 2027",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/3df3709c1fc7",
-          "author": "Coinpedia",
+          "id": "https://medium.com/p/2ee5b403ea47",
+          "author": "NordFX",
           "description": "",
-          "link": "https://medium.com/coinmonks/7-522-bitcoin-suddenly-moved-after-years-of-silence-what-happened-3df3709c1fc7?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-21T06:16:12.000Z",
+          "link": "https://medium.com/coinmonks/nordfx-morning-update-december-21-2026-2ee5b403ea47?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-21T13:00:07.000Z",
           "wordCount": null,
-          "title": "7,522 Bitcoin Suddenly Moved After Years of Silence What Happened?",
+          "title": "NordFX Morning Update — December 21, 2026",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/ca7de1440bed",
-          "author": "Arnab Kar (DC)",
-          "description": "",
-          "link": "https://medium.com/coinmonks/privana-faqs-your-questions-about-private-defi-by-oasis-answered-part-1-ca7de1440bed?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-21T06:15:53.000Z",
-          "wordCount": null,
-          "title": "Privana FAQs: Your Questions About Private DeFi by Oasis, Answered (Part 1)",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/fc68b1b74b35",
-          "author": "Muhammad Azhar",
-          "description": "",
-          "link": "https://medium.com/coinmonks/the-missing-half-of-a-bitcoin-runes-mints-took-27-of-the-block-space-and-paid-2-of-the-fees-fc68b1b74b35?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-21T06:15:47.000Z",
-          "wordCount": null,
-          "title": "The missing half of a Bitcoin rune’s mints took 27% of the block space and paid 2% of the fees",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/e44c9a19b96d",
+          "id": "https://medium.com/p/66143ec9cd4a",
           "author": "Finance News Nest",
           "description": "",
-          "link": "https://medium.com/coinmonks/uk-state-pension-2027-new-payment-changes-and-what-retirees-need-to-know-e44c9a19b96d?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-21T06:15:43.000Z",
+          "link": "https://medium.com/coinmonks/uk-tractor-company-enters-administration-what-it-means-for-jobs-business-and-the-economy-66143ec9cd4a?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-21T13:00:05.000Z",
           "wordCount": null,
-          "title": "UK State Pension 2027: New Payment Changes and What Retirees Need to Know",
+          "title": "UK Tractor Company Enters Administration: What It Means for Jobs, Business and the Economy",
           "imageUrl": null
         },
         {
-          "id": "https://medium.com/p/81f944a073dd",
-          "author": "Dr. Ink and grace",
-          "description": "Photo by Liana S on Unsplash\nContinue reading on Coinmonks »",
-          "link": "https://medium.com/coinmonks/the-art-of-leaving-your-old-self-behind-81f944a073dd?source=rss----721b17443fd5---4",
-          "publishedOn": "2026-12-21T06:14:27.000Z",
+          "id": "https://medium.com/p/dbf349a1c542",
+          "author": "Divyesh Patel",
+          "description": "",
+          "link": "https://medium.com/coinmonks/cross-chain-bridge-development-cost-full-breakdown-dbf349a1c542?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-21T12:59:38.000Z",
           "wordCount": null,
-          "title": "The art of leaving your old self behind.",
+          "title": "Cross-Chain Bridge Development Cost: Full Breakdown",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/b7f28514e68b",
+          "author": "Fensory",
+          "description": "",
+          "link": "https://medium.com/coinmonks/what-price-settles-an-s-p-500-future-at-expiry-b7f28514e68b?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-21T12:59:23.000Z",
+          "wordCount": null,
+          "title": "What price settles an S&P 500 future at expiry?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/e1c438a33025",
+          "author": "Fensory",
+          "description": "",
+          "link": "https://medium.com/coinmonks/what-changes-when-a-company-joins-the-nasdaq-100-e1c438a33025?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-21T12:59:12.000Z",
+          "wordCount": null,
+          "title": "What changes when a company joins the Nasdaq-100?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/2b5c18233fdf",
+          "author": "Muhammad Azhar",
+          "description": "",
+          "link": "https://medium.com/coinmonks/four-bitcoin-pools-already-write-the-coinbase-bip54-asks-for-and-eight-others-dont-2b5c18233fdf?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-21T12:59:01.000Z",
+          "wordCount": null,
+          "title": "Four Bitcoin pools already write the coinbase BIP54 asks for, and eight others don’t",
+          "imageUrl": null
+        },
+        {
+          "id": "https://medium.com/p/34459b84097d",
+          "author": "Medarion",
+          "description": "",
+          "link": "https://medium.com/coinmonks/151-majority-stakes-142-secondary-deals-africa-private-equity-wants-control-and-liquidity-34459b84097d?source=rss----721b17443fd5---4",
+          "publishedOn": "2026-12-21T12:58:55.000Z",
+          "wordCount": null,
+          "title": "151 Majority Stakes, 142 Secondary Deals. Africa Private Equity Wants Control and Liquidity",
           "imageUrl": null
         }
       ]
