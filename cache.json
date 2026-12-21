@@ -1,10 +1,48 @@
 {
   "sources": [
     {
+      "title": "Crypto Market Pool",
+      "feedUrl": "https://cryptomarketpool.com/feed/",
+      "siteUrl": "https://cryptomarketpool.com/",
+      "articles": []
+    },
+    {
+      "title": "cryptomaton",
+      "feedUrl": "https://www.cryptomaton.org/feed/",
+      "siteUrl": "https://www.cryptomaton.org/",
+      "articles": [
+        {
+          "id": "https://www.cryptomaton.org/?p=1787",
+          "author": "Andrei",
+          "description": "Since every Polymarket trade settles on-chain and is fully public, you can watch any wallet in real time and mirror its positions using a Polymarket Copytrading bot. In theory that sounds straightforward: find profitable traders and copy them. In practice, it’s a bit trickier than that. After testing thousands of trades across multiple leaders, I […]\nThe post I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are appeared first on cryptomaton.",
+          "link": "https://www.cryptomaton.org/2026/12/06/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-based-on-how-copyable-they-actually-are/",
+          "publishedOn": "2026-12-06T15:49:29.000Z",
+          "wordCount": 3423,
+          "title": "I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are",
+          "enclosure": {
+            "url": "https://www.cryptomaton.org/wp-content/uploads/2026/12/Video-Project-2-1.mp4",
+            "length": "1917219",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://www.cryptomaton.org/wp-content/uploads/2026/12/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-v0-ldh3r16zcq5i1.webp"
+        }
+      ]
+    },
+    {
       "title": "CoinsBench - Medium",
       "feedUrl": "https://coinsbench.com/feed",
       "siteUrl": "https://coinsbench.com?source=rss----f1cfd22cde3e---4",
       "articles": [
+        {
+          "id": "https://medium.com/p/13885563afcf",
+          "author": "Bozhidar Bonev",
+          "description": "",
+          "link": "https://coinsbench.com/soas-viii-part-i-the-fellowship-of-the-whales-13885563afcf?source=rss----f1cfd22cde3e---4",
+          "publishedOn": "2026-12-20T20:31:01.000Z",
+          "wordCount": null,
+          "title": "SOAS VIII — Part I: The Fellowship Of The Whales",
+          "imageUrl": null
+        },
         {
           "id": "https://medium.com/p/404862ae1626",
           "author": "siddarth sisodia",
@@ -93,16 +131,6 @@
           "publishedOn": "2026-12-11T09:25:10.000Z",
           "wordCount": null,
           "title": "Solana’s Trading Activity Is Picking Up. What Do the Numbers Show?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://medium.com/p/343044eabb6a",
-          "author": "Muhammad Azhar",
-          "description": "",
-          "link": "https://coinsbench.com/i-hand-wrote-ripemd-160-to-dodge-a-problem-i-did-not-have-343044eabb6a?source=rss----f1cfd22cde3e---4",
-          "publishedOn": "2026-12-11T09:25:06.000Z",
-          "wordCount": null,
-          "title": "I hand-wrote RIPEMD-160 to dodge a problem I did not have",
           "imageUrl": null
         }
       ]

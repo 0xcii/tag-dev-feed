@@ -1,10 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-20T20:27:40.492Z</id>
+    <id>urn:2026-12-21T00:11:28.325Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-20T20:27:40.492Z</updated>
+    <updated>2026-12-21T00:11:28.325Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[SOAS VIII — Part I: The Fellowship Of The Whales]]></title>
+        <id>https://medium.com/p/13885563afcf</id>
+        <link href="https://coinsbench.com/soas-viii-part-i-the-fellowship-of-the-whales-13885563afcf?source=rss----f1cfd22cde3e---4"/>
+        <updated>2026-12-20T20:31:01.000Z</updated>
+        <author>
+            <name>Bozhidar Bonev</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Bitcoin Security and Quantum Resistance Trends in 2026]]></title>
         <id>https://medium.com/p/aa885b298622</id>
@@ -190,12 +199,14 @@ Continue reading on CoinsBench »]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I hand-wrote RIPEMD-160 to dodge a problem I did not have]]></title>
-        <id>https://medium.com/p/343044eabb6a</id>
-        <link href="https://coinsbench.com/i-hand-wrote-ripemd-160-to-dodge-a-problem-i-did-not-have-343044eabb6a?source=rss----f1cfd22cde3e---4"/>
-        <updated>2026-12-11T09:25:06.000Z</updated>
+        <title type="html"><![CDATA[I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are]]></title>
+        <id>https://www.cryptomaton.org/?p=1787</id>
+        <link href="https://www.cryptomaton.org/2026/12/06/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-based-on-how-copyable-they-actually-are/"/>
+        <updated>2026-12-06T15:49:29.000Z</updated>
+        <summary type="html"><![CDATA[Since every Polymarket trade settles on-chain and is fully public, you can watch any wallet in real time and mirror its positions using a Polymarket Copytrading bot. In theory that sounds straightforward: find profitable traders and copy them. In practice, it’s a bit trickier than that. After testing thousands of trades across multiple leaders, I […]
+The post I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are appeared first on cryptomaton.]]></summary>
         <author>
-            <name>Muhammad Azhar</name>
+            <name>Andrei</name>
         </author>
     </entry>
 </feed>
