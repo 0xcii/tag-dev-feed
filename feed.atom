@@ -1,10 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-25T09:53:39.894Z</id>
+    <id>urn:2026-12-25T17:02:26.056Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-25T09:53:39.894Z</updated>
+    <updated>2026-12-25T17:02:26.056Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Before and After: Three Contract Patterns Made Quantum-Ready]]></title>
+        <id>https://medium.com/p/725216378996</id>
+        <link href="https://coinsbench.com/before-and-after-three-contract-patterns-made-quantum-ready-725216378996?source=rss----f1cfd22cde3e---4"/>
+        <updated>2026-12-25T12:37:09.000Z</updated>
+        <author>
+            <name>Manish Verma</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[72 Africa Private Equity Deals in 2026 Already Beat 41 in All of 2025]]></title>
         <id>https://medium.com/p/b7011dff3eb6</id>
@@ -190,12 +199,14 @@ Continue reading on Coinmonks »]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Gasless Transactions Aren’t Really Gasless: What Developers Need to Know About ERC-4337]]></title>
-        <id>https://medium.com/p/6582e09393d6</id>
-        <link href="https://coinsbench.com/gasless-transactions-arent-really-gasless-what-developers-need-to-know-about-erc-4337-6582e09393d6?source=rss----f1cfd22cde3e---4"/>
-        <updated>2026-12-14T10:36:31.000Z</updated>
+        <title type="html"><![CDATA[I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are]]></title>
+        <id>https://www.cryptomaton.org/?p=1787</id>
+        <link href="https://www.cryptomaton.org/2026/12/06/i-made-a-polymarket-copytrading-app-that-ranks-top-traders-based-on-how-copyable-they-actually-are/"/>
+        <updated>2026-12-06T15:49:29.000Z</updated>
+        <summary type="html"><![CDATA[Since every Polymarket trade settles on-chain and is fully public, you can watch any wallet in real time and mirror its positions using a Polymarket Copytrading bot. In theory that sounds straightforward: find profitable traders and copy them. In practice, it’s a bit trickier than that. After testing thousands of trades across multiple leaders, I […]
+The post I made a Polymarket Copytrading app that ranks top traders based on how copyable they actually are appeared first on cryptomaton.]]></summary>
         <author>
-            <name>Manmit</name>
+            <name>Andrei</name>
         </author>
     </entry>
 </feed>
