@@ -1,10 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-25T17:02:26.056Z</id>
+    <id>urn:2026-12-25T22:28:20.300Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-25T17:02:26.056Z</updated>
+    <updated>2026-12-25T22:28:20.300Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[SOAS VIII — Part II: The Two Flaws]]></title>
+        <id>https://medium.com/p/bae78ac285b7</id>
+        <link href="https://coinsbench.com/soas-viii-part-ii-the-two-flaws-bae78ac285b7?source=rss----f1cfd22cde3e---4"/>
+        <updated>2026-12-25T20:31:01.000Z</updated>
+        <author>
+            <name>Bozhidar Bonev</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Before and After: Three Contract Patterns Made Quantum-Ready]]></title>
         <id>https://medium.com/p/725216378996</id>
@@ -187,15 +196,6 @@ Continue reading on Coinmonks »]]></summary>
         <updated>2026-12-14T10:36:47.000Z</updated>
         <author>
             <name>Kevin Nyaga</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My Fuzz Test Passed. The Bug Was Still There.]]></title>
-        <id>https://medium.com/p/963798822d09</id>
-        <link href="https://coinsbench.com/my-fuzz-test-passed-the-bug-was-still-there-963798822d09?source=rss----f1cfd22cde3e---4"/>
-        <updated>2026-12-14T10:36:36.000Z</updated>
-        <author>
-            <name>siddarth sisodia</name>
         </author>
     </entry>
     <entry>
