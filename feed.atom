@@ -1,10 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-28T04:46:52.132Z</id>
+    <id>urn:2026-12-28T13:54:03.602Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-28T04:46:52.132Z</updated>
+    <updated>2026-12-28T13:54:03.602Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Trace-Level Vulnerability Detection for Solana Smart Contracts]]></title>
+        <id>https://medium.com/p/42cc4830abd4</id>
+        <link href="https://coinsbench.com/trace-level-vulnerability-detection-for-solana-smart-contracts-42cc4830abd4?source=rss----f1cfd22cde3e---4"/>
+        <updated>2026-12-28T12:25:57.000Z</updated>
+        <author>
+            <name>Manojliwera</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Designing a Non-Custodial Stablecoin Payment Gateway: From Invoice Generation to On-Chain…]]></title>
         <id>https://medium.com/p/b1d9f18e27e0</id>
@@ -178,15 +187,6 @@ Continue reading on Coinmonks »]]></summary>
         <updated>2026-12-20T20:31:01.000Z</updated>
         <author>
             <name>Bozhidar Bonev</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[One String, Two Parsers: How a Fake Ethereum Address Made THORChain Pay the Wrong Wallet]]></title>
-        <id>https://medium.com/p/404862ae1626</id>
-        <link href="https://coinsbench.com/one-string-two-parsers-how-a-fake-ethereum-address-made-thorchain-pay-the-wrong-wallet-404862ae1626?source=rss----f1cfd22cde3e---4"/>
-        <updated>2026-12-18T13:31:08.000Z</updated>
-        <author>
-            <name>siddarth sisodia</name>
         </author>
     </entry>
     <entry>
